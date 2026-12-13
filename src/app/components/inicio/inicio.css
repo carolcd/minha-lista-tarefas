@@ -1,0 +1,64 @@
+
+.pagina {
+  min-height: 100vh;
+  background: #fff5fa;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 25px 8%;
+  background: white;
+  color: #b34d83;
+}
+
+main {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.conteudo {
+  max-width: 450px;
+}
+
+h1 {
+  color: #a63d76;
+  font-size: 42px;
+}
+
+p {
+  color: #777;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.botao {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 25px;
+  background: #d979a8;
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.botao:hover {
+  background: #b34d83;
+}
+
+.imagem {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: #f7d9e9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 45px;
+}

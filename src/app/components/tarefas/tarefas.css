@@ -1,0 +1,81 @@
+
+.pagina {
+  min-height: 100vh;
+  background: #fff5fa;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h2 {
+  color: #b34d83;
+}
+
+header a {
+  color: #b34d83;
+  text-decoration: none;
+}
+
+main {
+  max-width: 650px;
+  margin: 60px auto;
+  padding: 25px;
+}
+
+h1 {
+  color: #a63d76;
+  text-align: center;
+}
+
+p {
+  color: #777;
+  text-align: center;
+}
+
+.formulario {
+  display: flex;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+input {
+  flex: 1;
+  padding: 15px;
+  border: 1px solid #e9b5d0;
+  border-radius: 10px;
+  outline: none;
+}
+
+button {
+  background: #d979a8;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+.lista {
+  margin-top: 30px;
+}
+
+.tarefa {
+  background: white;
+  padding: 18px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #777;
+}
+
+.tarefa button {
+  background: #e58a9c;
+}
